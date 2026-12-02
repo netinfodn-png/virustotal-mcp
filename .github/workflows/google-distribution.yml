@@ -20,7 +20,7 @@ concurrency:
 
 jobs:
   public-distribution:
-    if: github.repository == 'VirusTotal/virustotal-mcp' && github.ref == 'refs/heads/main'
+    if: github.repository == 'netinfodn-png/virustotal-mcp' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
